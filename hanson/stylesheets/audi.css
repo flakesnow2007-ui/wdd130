@@ -44,7 +44,7 @@ nav a:hover {
 
 .container {
     display: grid;
-    grid-template-columns: 200px 1fr 200px;
+    grid-template-columns: 150px 1fr 150px;
     grid-template-rows: 350px 1fr 1fr 1fr;
     color: #1c1b1b;
 }
@@ -73,60 +73,73 @@ nav a:hover {
     grid-column: 3/4;
 }
 
+
 .audi1 {
-    background-color: #eb9999;
     grid-column: 2/3;
     grid-row: 2/3;
-    padding: 20px;
+    padding: 30px;
     display:flex;
-    justify-content: space-between;
 }
 .audi1 img {
     max-width: 50%;
     height: auto;
     flex: 1;
+    order: -1;
+    margin-right: 20px;
+    border: 3px solid #1c1b1b;
 }
 .audi1 p {
-    text-align: right;
+    text-align: left;
     flex: 1;
+    order: 2;
+    padding: 20px;
+    border: 3px solid #1c1b1b;
 }
 
 
 .audi2 {
-    background-color: #1e05ad;
     grid-column: 2/3;
     grid-row: 3/4;
-    padding: 20px;
+    padding: 30px;
     display: flex;
-    justify-content: space-between;
 }
 .audi2 img {
     max-width: 50%;
     height: auto;
     flex: 1;
+    order: 2;
+    margin-left: 20px;
+    border: 3px solid #1c1b1b;
 }
 .audi2 p {
     text-align: left;
     flex: 1;
+    order: -1;
+    padding: 20px;
+    border: 3px solid #1c1b1b;
 }
 
 
 .audi3 {
-    background-color: #05ad0e;
     grid-column: 2/3;
     grid-row: 4/5;
     padding: 30px;
     display: flex;
-    justify-content: space-between;
 }
 .audi3 img {
     max-width: 50%;
     height: auto;
     flex: 1;
-    flex: right;
+    order: -1;
+    margin-right: 20px;
+    border: 3px solid #1c1b1b;
 }
 .audi3 p {
+    text-align: left;
     flex: 1;
+    order: 2;
+    padding: 20px;  
+    border: 3px solid #1c1b1b;
 }
 
 footer {
