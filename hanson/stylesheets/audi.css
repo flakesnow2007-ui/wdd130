@@ -78,8 +78,9 @@ nav a:hover {
     grid-column: 2/3;
     grid-row: 2/3;
     padding: 30px;
-    display:flex;
+    display: flex;
 }
+
 .audi1 img {
     max-width: 50%;
     height: auto;
@@ -88,12 +89,13 @@ nav a:hover {
     margin-right: 20px;
     border: 3px solid #1c1b1b;
 }
+
 .audi1 p {
     text-align: left;
     flex: 1;
     order: 2;
-    padding: 20px;
     border: 3px solid #1c1b1b;
+    padding: 20px;
 }
 
 

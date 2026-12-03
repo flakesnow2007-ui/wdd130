@@ -45,7 +45,7 @@ nav a:hover {
 .container {
     display: grid;
     grid-template-columns: 150px 1fr 150px;
-    grid-template-rows: 350px 300px 1fr 1fr 1fr;
+    grid-template-rows: 350px 1fr 1fr 1fr;
     color: #1c1b1b;
 }
 
@@ -60,24 +60,7 @@ nav a:hover {
     object-fit: cover;
     border-bottom: 3px solid red;
 }
-.lancia1 {
-    background-color: #fca2a2;
-    grid-column: 2/3;
-    grid-row: 2/3;
-    padding: 20px;
-}
-.lancia2 {
-    background-color: #1e05ad;
-    grid-column: 2/3;
-    grid-row: 3/4;
-    padding: 20px;
-}
-.lancia3 {
-    background-color: #05ad0e;
-    grid-column: 2/3;
-    grid-row: 4/5;
-    padding: 20px;
-}
+
 
 #border1 {
     background-color: #bd030a;
@@ -88,6 +71,77 @@ nav a:hover {
     background-color: #bd030a;
     grid-row: 2/6;
     grid-column: 3/4;
+}
+
+
+.lancia1 {
+    grid-column: 2/3;
+    grid-row: 2/3;
+    padding: 30px;
+    display: flex;
+}
+
+.lancia1 img {
+    max-width: 50%;
+    height: auto;
+    flex: 1;
+    order: -1;
+    margin-right: 20px;
+    border: 3px solid #1c1b1b;
+}
+
+.lancia1 p {
+    text-align: left;
+    flex: 1;
+    order: 2;
+    border: 3px solid #1c1b1b;
+    padding: 20px;
+}
+
+
+.lancia2 {
+    grid-column: 2/3;
+    grid-row: 3/4;
+    padding: 30px;
+    display: flex;
+}
+.lancia2 img {
+    max-width: 50%;
+    height: auto;
+    flex: 1;
+    order: 2;
+    margin-left: 20px;
+    border: 3px solid #1c1b1b;
+}
+.lancia2 p {
+    text-align: left;
+    flex: 1;
+    order: -1;
+    padding: 20px;
+    border: 3px solid #1c1b1b;
+}
+
+
+.lancia3 {
+    grid-column: 2/3;
+    grid-row: 4/5;
+    padding: 30px;
+    display: flex;
+}
+.lancia3 img {
+    max-width: 50%;
+    height: auto;
+    flex: 1;
+    order: -1;
+    margin-right: 20px;
+    border: 3px solid #1c1b1b;
+}
+.lancia3 p {
+    text-align: left;
+    flex: 1;
+    order: 2;
+    padding: 20px;  
+    border: 3px solid #1c1b1b;
 }
 
 footer {
