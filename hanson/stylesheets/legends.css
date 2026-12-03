@@ -14,6 +14,9 @@ header {
     border-bottom: 3px solid red;
 }
 
+h2 {
+    font-family: 'TASA Explorer', sans-serif;
+}
 nav {
     margin: 0 auto;
     display: flex;

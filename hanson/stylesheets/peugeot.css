@@ -14,6 +14,10 @@ header {
     border-bottom: 3px solid red;
 }
 
+p {
+    font-family: 'TASA Explorer', sans-serif;
+}
+
 nav {
     margin: 0 auto;
     display: flex;
@@ -87,14 +91,16 @@ nav a:hover {
     flex: 1;
     order: -1;
     margin-right: 20px;
-    border: 3px solid #1c1b1b;
+    border: 3px solid #4a5784;
+    box-shadow: -5px 5px 10px #4a5784;
 }
 
 .peugeot1 p {
     text-align: left;
     flex: 1;
     order: 2;
-    border: 3px solid #1c1b1b;
+    border: 3px solid #4a5784;
+    box-shadow: 5px 5px 10px #4a5784;
     padding: 20px;
 }
 
@@ -111,14 +117,16 @@ nav a:hover {
     flex: 1;
     order: 2;
     margin-left: 20px;
-    border: 3px solid #1c1b1b;
+    border: 3px solid #9a7733;
+    box-shadow: 5px 5px 10px #9a7733;
 }
 .peugeot2 p {
     text-align: left;
     flex: 1;
     order: -1;
     padding: 20px;
-    border: 3px solid #1c1b1b;
+    border: 3px solid #9a7733;
+    box-shadow: -5px 5px 10px #9a7733;
 }
 
 
@@ -134,14 +142,16 @@ nav a:hover {
     flex: 1;
     order: -1;
     margin-right: 20px;
-    border: 3px solid #1c1b1b;
+    border: 3px solid #728bb4;
+    box-shadow: -5px 5px 10px #728bb4;
 }
 .peugeot3 p {
     text-align: left;
     flex: 1;
     order: 2;
     padding: 20px;  
-    border: 3px solid #1c1b1b;
+    border: 3px solid #728bb4;
+    box-shadow: 5px 5px 10px #728bb4;
 }
 
 footer {
@@ -166,10 +176,16 @@ footer p {
         font-size: 28px;
         margin-left: 1rem;
     }
-    .peugeot img,
-    .lancia img,
-    .peugeot img {
-        max-width: 400px;
+    .peugeot1, .peugeot2, .peugeot3 {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .peugeot1 img,
+    .peugeot2 img,
+    .peugeot3 img {
+        max-width: 100%;
+        margin: 30px;
     }
     #border1,
     #border2 {
@@ -205,26 +221,23 @@ footer p {
         object-fit: cover;
         object-position: middle;
     }
-    .hero h1 {
-        width: 90%;
-        margin: 25px auto;
-        padding: 15px;
-        font-size: 22px;
-    }
-    .peugeot,
-    .lancia,
-    .peugeot {
+
+    .peugeot1,
+    .peugeot2,
+    .peugeot3 {
         grid-column: 1;
         grid-row: auto;
         padding: 20px;
+        flex-direction: column;
     }
 
-    .peugeot img,
-    .lancia img,
-    .peugeot img {
+    .peugeot1 img,
+    .peugeot2 img,
+    .peugeot3 img {
         width: 100%;
         max-width: 500px;
         height: auto;
+        margin: 30px;
     }
 
     #border1,
