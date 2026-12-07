@@ -235,6 +235,26 @@ header nav a:hover {
     color: #f1f1f1;
 }
 
+.client {
+    text-align: center;
+    margin: 2rem 0;
+}
+.client a {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--bg-light);
+    font-family: Chewy, sans-serif;
+    font-size: 1.2rem;
+    padding: 0.8rem 1.5rem;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+.client a:hover {
+    background-color: var(--dark-accent);
+    color: var(--warm-accent);
+}
+
 /* Footer Styles */
 footer {
     background-color: var(--primary-color);
