@@ -27,7 +27,7 @@ nav {
     padding: 1rem 2rem;
 
 }
-nav img {
+nav a img {
     width: 200px;
     height: auto;
 }
@@ -40,12 +40,13 @@ nav a {
     font-family: sans-serif;
     font-size: 40px;
 }
-nav a:hover {
+nav a:hover:not(.logo) {
     background-color: #fcfcfc;
     padding: 10px;
     border-radius: 5px;
     color:#bd030a;
 }
+
 
 .container {
     display: grid;
