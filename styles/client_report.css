@@ -1,0 +1,168 @@
+@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Crafty+Girls&family=Emilys+Candy&family=Schoolbell&display=swap');
+
+:root {
+    --primary-color: #0892A5;
+    --secondary-color: #06908F;
+    --light-accent: #b5e5e5;
+    --warm-accent: #DBB68F;
+    --dark-accent: #BB7E5D;
+    --bg-light: #f9f9f9;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Emilys Candy', 'Crafty Girls', 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: var(--secondary-color);
+    background-color: var(--warm-accent);
+    line-height: 1.6;
+}
+
+h1 {
+    font-family: Chewy, Schoolbell, 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: var(--primary-color);
+}
+
+/* Header Styles */
+header {
+    display: flex;
+    justify-content: center;
+    background-color: var(--dark-accent);
+    padding: 1rem 2rem;
+    border-bottom: 3px solid var(--light-accent);
+}
+
+/* header nav a {
+    font-family: Chewy, Schoolbell, sans-serif;
+    text-decoration: none;
+    color: var(--light-accent);
+    padding: 20px;
+    transition: color 0.3s ease;
+    line-height: 2.6;
+} */
+
+header nav a img {
+    width: 200px;
+    height:150px;
+    border: 3px solid var(--light-accent);
+    margin: 10px;
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+
+}
+
+header nav a img:hover {
+    border: 3px solid var(--warm-accent);
+    transform: scale(1.1);
+}
+
+/* Body */
+.client-report {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: var(--bg-light);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    line-height: 1.9;
+
+}
+.developer-report {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: var(--bg-light);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    line-height: 1.9;
+}
+p {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.button {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    color: var(--warm-accent);
+    background-color: var(--dark-accent);
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 1s ease;
+}
+.button:hover {
+    background-color: var(--secondary-color);
+    color: var(--light-accent);
+}
+footer {
+    background-color: var(--primary-color);
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 1.5rem;
+    align-items: center;
+    border-top: 3px solid var(--dark-accent);
+}
+
+footer img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;    
+}
+
+footer nav {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+footer nav a {
+    text-decoration: none;
+    font-family: Chewy, sans-serif;
+    color: var(--light-accent);
+    padding: 15px;
+}
+footer nav a img {
+    width: 200px;
+    height:150px;
+    border: 3px solid var(--light-accent);
+    transition: transform 0.2s ease;
+
+}
+
+footer nav a img:hover {
+    border: 3px solid var(--warm-accent);
+    transform: scale(1.1);
+}
+
+.social {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+    padding: 15px;
+}
+
+.social img {
+    width: 24px;
+    height: 24px;
+    transition: transform 0.2s ease;
+}
+
+.social img:hover {
+    transform: scale(1.1);
+}
+
+footer p {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--light-accent);
+    margin-top: 1rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    padding-top: 1rem;
+}
